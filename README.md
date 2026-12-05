@@ -6,7 +6,7 @@ Video
 
 Arc x QuickNode: Arc RPC infrastructure you can actually ship o
 Feb 4th, 2026
-Video
+
 Roundtable: Arc the Economic OS w/Jeremy Allaire and Nikhil Chandhok Pt. 3
 Dec 6th, 2025
 Blog
