@@ -12,7 +12,7 @@ Dec 6th, 2025
 
 TRM Labs joins Arc: blockchain intelligence + monitoring for enterprise-grade apps
 Mar 27th, 
-Video
+V
 How to Use USDC in Real-World Payments Application (Part 1)
 Dec 9th, 2025
 Fungo could bring new use cases to NFTs.
