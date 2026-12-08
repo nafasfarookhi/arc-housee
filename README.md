@@ -1,6 +1,5 @@
 # arc-housee
-daily cheking 
-Video
+daily cheki
 
 
 
