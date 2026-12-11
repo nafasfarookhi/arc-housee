@@ -7,7 +7,7 @@ Arc x QuickNode: Arc RPC infrastructure you can actually ship o
 Feb 4th, 2026
 
 Roundtable: Arc the Economic OS w/Jeremy Allaire and Nikhil Chandhok Pt. 3
-Dec 6th, 2025
+Dec 6th, 
 
 TRM Labs joins Arc: blockchain intelligence + monitoring for enterprise-grade apps
 Mar 27th, 
