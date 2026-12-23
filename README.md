@@ -19,7 +19,7 @@ Goldsky 🤝 Arc Builders Fund: real-time data infrastructure for onchain financ
 May 26th, 2026
 Video
 How Does Circle Gateway Work? | Explained
-Dec 18th, 2025
+Dec 18th025
 Video
 Event Replay: Day One Architect: Para
 Feb 6th, 2026
